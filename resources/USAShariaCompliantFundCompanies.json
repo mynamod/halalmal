@@ -38,7 +38,10 @@
         {"symbols":["SPSK"],"name":"Dow Jones Global Sukuk ETF","sukuk":true},
         {"symbols":["SPRE"],"name":"S&P Global REIT Sharia ETF","sukuk":false},
         {"symbols":["SPTE"],"name":"S&P Global Technology ETF","sukuk":false},
-        {"symbols":["SPWO"],"name":"S&P World (ex-US) ETF","sukuk":false}
+        {"symbols":["SPWO"],"name":"S&P World (ex-US) ETF","sukuk":false},
+        {"symbols":["SPTAX","SPTMX"],"name":"SP Funds 2030 Target Date Fund","sukuk":false},
+        {"symbols":["SPTBX","SPTNX"],"name":"SP Funds 2040 Target Date Fund","sukuk":false},
+        {"symbols":["SPTCX","SPTOX"],"name":"SP Funds 2050 Target Date Fund","sukuk":false}
       ]
     },
     {
