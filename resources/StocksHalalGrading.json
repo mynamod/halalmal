@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-24",
- "about": "Verdicts calculated from company reports using our own rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
+ "about": "Verdicts calculated from company reports using the Halal Mal rules. This is not a fatwa. No scholar has reviewed the rules yet. The numbers can contain mistakes: check before you rely on them, and ask a scholar if you are unsure.",
  "rules": [
   {
    "rule": "Debt with interest: up to 30% of market value (12-month average).",
-   "from": "AAOIFI; the 12-month average is ours"
+   "from": "AAOIFI; the 12-month average is Halal Mal's"
   },
   {
    "rule": "Cash and interest-paying investments: up to 30% of market value.",
-   "from": "AAOIFI; counting all cash is ours"
+   "from": "AAOIFI; counting all cash is Halal Mal's"
   },
   {
    "rule": "Haram income: up to 5% of total income.",
@@ -16,19 +16,19 @@
   },
   {
    "rule": "Haram income plus 10% of doubtful income over 5%: Doubtful.",
-   "from": "Ours"
+   "from": "Halal Mal"
   },
   {
    "rule": "Not Compliant main businesses: interest and banks, conventional insurance, alcohol, pork, gambling, adult content, tobacco, cannabis.",
-   "from": "AAOIFI for interest, alcohol and pork; the rest is ours"
+   "from": "AAOIFI for interest, alcohol and pork; the rest is Halal Mal's"
   },
   {
    "rule": "Interest a company doesn't report is estimated at 6% of its average cash (interestEstimated).",
-   "from": "Ours"
+   "from": "Halal Mal"
   },
   {
-   "rule": "Funds that screen for Sharia compliance themselves, from a list we chose: Halal.",
-   "from": "Ours"
+   "rule": "Funds that screen for Sharia compliance themselves, from a list chosen by Halal Mal: Halal.",
+   "from": "Halal Mal"
   }
  ],
  "verdicts": {
@@ -10025,189 +10025,189 @@
    "symbol": "AMAGX",
    "name": "Amana Growth Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMIGX",
    "name": "Amana Growth Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMANX",
    "name": "Amana Income Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMINX",
    "name": "Amana Income Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMDWX",
    "name": "Amana Developing World Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026."
   },
   {
    "symbol": "AMIDX",
    "name": "Amana Developing World Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026."
   },
   {
    "symbol": "AMAPX",
    "name": "Amana Participation Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Sukuk fund."
   },
   {
    "symbol": "AMIPX",
    "name": "Amana Participation Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Sukuk fund."
   },
   {
    "symbol": "AMGR",
    "name": "Amana Growth ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Google (Alphabet), Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMEI",
    "name": "Amana Equity Income ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 08/31/2026)."
   },
   {
    "symbol": "AMEM",
    "name": "Amana Developing World ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Amana Funds (Saturna Capital). Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 08/31/2026."
   },
   {
    "symbol": "ADJEX",
    "name": "Azzad Ethical Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Azzad Funds. We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Azzad Funds. Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Expedia (holdings of 09/30/2026)."
   },
   {
    "symbol": "WISEX",
    "name": "Azzad Wise Capital Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Azzad Funds. We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Azzad Funds. Halal Mal relies on the fund's own screening.",
    "note": "Sukuk fund."
   },
   {
    "symbol": "MNZL",
    "name": "Manzil Russell Halal USA Broad Market ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Manzil Funds. We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Manzil Funds. Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Airbnb, HP Inc. (holdings of 10/30/2026)."
   },
   {
    "symbol": "SPUS",
    "name": "S&P 500 Sharia Industry Exclusions ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Booking Holdings, Expedia, Google (Alphabet), Microsoft (holdings of 12/23/2026)."
   },
   {
    "symbol": "SPSK",
    "name": "Dow Jones Global Sukuk ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
    "note": "Sukuk fund."
   },
   {
    "symbol": "SPRE",
    "name": "S&P Global REIT Sharia ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 12/23/2026."
   },
   {
    "symbol": "SPTE",
    "name": "S&P Global Technology ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Microsoft (holdings of 12/23/2026)."
   },
   {
    "symbol": "SPWO",
    "name": "S&P World (ex-US) ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 12/23/2026."
   },
   {
    "symbol": "SPTAX",
    "name": "SP Funds 2030 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "SPTMX",
    "name": "SP Funds 2030 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "SPTBX",
    "name": "SP Funds 2040 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "SPTNX",
    "name": "SP Funds 2040 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "SPTCX",
    "name": "SP Funds 2050 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "SPTOX",
    "name": "SP Funds 2050 Target Date Fund",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). We rely on the fund's own screening.",
-   "note": "We haven't checked this fund for companies on the BDS boycott list."
+   "reason": "Sharia-screened fund by SP Funds (ShariaPortfolio). Halal Mal relies on the fund's own screening.",
+   "note": "Halal Mal hasn't checked this fund for companies on the BDS boycott list."
   },
   {
    "symbol": "HLAL",
    "name": "Wahed FTSE USA Shariah ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Wahed Funds. We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Wahed Funds. Halal Mal relies on the fund's own screening.",
    "note": "Holds companies on the BDS boycott list: Chevron, Coca-Cola, Dell Technologies, Google (Alphabet), HP Inc., Hewlett Packard Enterprise, Intel, Microsoft (holdings of 12/23/2026)."
   },
   {
    "symbol": "UMMA",
    "name": "Wahed Dow Jones Islamic World ETF",
    "verdict": "Halal",
-   "reason": "Sharia-screened fund by Wahed Funds. We rely on the fund's own screening.",
+   "reason": "Sharia-screened fund by Wahed Funds. Halal Mal relies on the fund's own screening.",
    "note": "No company on the BDS boycott list found in the holdings of 12/23/2026."
   },
   {
@@ -10216,6 +10216,13 @@
    "verdict": "Halal",
    "reason": "Holds real gold set aside for the fund; no lending, borrowing or futures (yearly report for 09/30/2026).",
    "note": ""
+  },
+  {
+   "symbol": "KWIN",
+   "name": "KraneShares Wahed Alternative Income Index ETF",
+   "verdict": "Unknown",
+   "reason": "Wahed reviews its stocks for Sharia compliance, but its income comes from stock options, which the Halal Mal rules don't allow. Not settled yet.",
+   "note": "Holds companies on the BDS boycott list: Amazon, Intel (holdings of 12/23/2026)."
   }
  ]
 }
