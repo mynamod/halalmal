@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-23",
+  "about": "Fund companies in the USA that offer Sharia-compliant funds, by the companies' own description, with the page where each one publishes its purification figures. Being on this list is not a Sharia check of a fund: check each fund yourself. Not connected to these companies; may be out of date.",
+  "companies": [
+    {
+      "name": "Amana Funds (Saturna Capital)",
+      "purificationUrl": "https://www.saturna.com/amana/purification-calculator",
+      "funds": [
+        {"symbols":["AMAGX","AMIGX"],"name":"Amana Growth Fund","sukuk":false},
+        {"symbols":["AMANX","AMINX"],"name":"Amana Income Fund","sukuk":false},
+        {"symbols":["AMDWX","AMIDX"],"name":"Amana Developing World Fund","sukuk":false},
+        {"symbols":["AMAPX","AMIPX"],"name":"Amana Participation Fund","sukuk":true},
+        {"symbols":["AMGR"],"name":"Amana Growth ETF","sukuk":false},
+        {"symbols":["AMEI"],"name":"Amana Equity Income ETF","sukuk":false},
+        {"symbols":["AMEM"],"name":"Amana Developing World ETF","sukuk":false}
+      ]
+    },
+    {
+      "name": "Azzad Funds",
+      "purificationUrl": "https://azzadasset.com/purification-calculator/",
+      "funds": [
+        {"symbols":["ADJEX"],"name":"Azzad Ethical Fund","sukuk":false},
+        {"symbols":["WISEX"],"name":"Azzad Wise Capital Fund","sukuk":true}
+      ]
+    },
+    {
+      "name": "Manzil Funds",
+      "purificationUrl": "https://manzilfunds.com/purification-calculator/",
+      "funds": [
+        {"symbols":["MNZL"],"name":"Manzil Russell Halal USA Broad Market ETF","sukuk":false}
+      ]
+    },
+    {
+      "name": "SP Funds (ShariaPortfolio)",
+      "purificationUrl": "https://www.sp-funds.com/purification-calculator/",
+      "funds": [
+        {"symbols":["SPUS"],"name":"S&P 500 Sharia Industry Exclusions ETF","sukuk":false},
+        {"symbols":["SPSK"],"name":"Dow Jones Global Sukuk ETF","sukuk":true},
+        {"symbols":["SPRE"],"name":"S&P Global REIT Sharia ETF","sukuk":false},
+        {"symbols":["SPTE"],"name":"S&P Global Technology ETF","sukuk":false},
+        {"symbols":["SPWO"],"name":"S&P World (ex-US) ETF","sukuk":false}
+      ]
+    },
+    {
+      "name": "Wahed Funds",
+      "purificationUrl": "https://www.wahed.com/{ticker}",
+      "funds": [
+        {"symbols":["HLAL"],"name":"Wahed FTSE USA Shariah ETF","sukuk":false},
+        {"symbols":["UMMA"],"name":"Wahed Dow Jones Islamic World ETF","sukuk":false}
+      ]
+    }
+  ]
+}
