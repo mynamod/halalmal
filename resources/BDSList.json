@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "source": "https://bdsmovement.net/Guide-to-BDS-Boycott",
-  "about": "Companies named on the BDS movement's boycott guide. The stock symbols are our own matching and may contain mistakes. Not connected to the BDS movement. BDS also asks people to avoid Israeli companies in general; those are not listed one by one here.",
+  "about": "Companies named on the BDS movement's boycott guide, plus a few added by the list owner (their notes say so). The stock symbols are our own matching and may contain mistakes. Not connected to the BDS movement. BDS also asks people to avoid Israeli companies in general; those are not listed one by one here.",
   "companies": [
     {"symbol":"CVX","name":"Chevron","note":"Consumer boycott target. Includes the Caltex and Texaco brands. BDS cites gas extraction in the East Mediterranean. Verified on list."},
     {"symbol":"INTC","name":"Intel","note":"Consumer boycott target. BDS cites its large investments in Israel. Verified on list."},
@@ -33,6 +33,10 @@
     {"symbol":"AMZN","name":"Amazon","note":"Pressure target. BDS cites the Project Nimbus cloud contract. Verified on list."},
     {"symbol":"BKNG","name":"Booking Holdings","note":"Pressure target. BDS cites rentals in Israeli settlements. Verified on list."},
     {"symbol":"ABNB","name":"Airbnb","note":"Pressure target. BDS cites rentals in Israeli settlements. Verified on list."},
-    {"symbol":"EXPE","name":"Expedia","note":"Pressure target. BDS cites rentals in Israeli settlements. Verified on list."}
+    {"symbol":"EXPE","name":"Expedia","note":"Pressure target. BDS cites rentals in Israeli settlements. Verified on list."},
+    {"symbol":"LMT","name":"Lockheed Martin","note":"Added by the list owner; not named on the BDS boycott guide. A UN Special Rapporteur report (A/HRC/59/23) cites its F-35 aircraft programme with Israel."},
+    {"symbol":"ESLT","name":"Elbit Systems","note":"Added by the list owner; not named on the BDS boycott guide. Israeli company. A UN Special Rapporteur report (A/HRC/59/23) cites drones supplied to the Israeli military."},
+    {"symbol":"BA","name":"Boeing","note":"Added by the list owner; not named on the BDS boycott guide. Human Rights Watch cites its GBU-39 bombs in Israeli strikes on schools in Gaza."},
+    {"symbol":"CAT","name":"Caterpillar","note":"Added by the list owner; not named on the BDS boycott guide. A UN Special Rapporteur report (A/HRC/59/23) cites equipment used for demolitions in Gaza."}
   ]
 }
